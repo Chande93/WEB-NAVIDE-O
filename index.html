@@ -88,8 +88,31 @@
         <p class="anfitriones">Invita: Familia Cano Rodríguez</p>
         <h1>Pijamada Navideña</h1>
         <p class="subtitulo">
-          Ponte tu mejor pijama navideña y acompáñanos a pasar una noche increíble entre juegos, música y cena.
+          Ponte tu mejor pijama navideña y acompáñanos a pasar una noche increíble entre juegos, música, piscina infantil y cena.
         </p>
+
+        <!-- Cuenta regresiva al evento -->
+        <div class="cuenta-regresiva" aria-label="Cuenta regresiva para el evento">
+          <span class="titulo-regresiva">Falta para la pijamada:</span>
+          <div class="bloques-tiempo">
+            <div class="bloque-t">
+              <strong id="cd-dias">--</strong>
+              <small>Días</small>
+            </div>
+            <div class="bloque-t">
+              <strong id="cd-horas">--</strong>
+              <small>Horas</small>
+            </div>
+            <div class="bloque-t">
+              <strong id="cd-minutos">--</strong>
+              <small>Min</small>
+            </div>
+            <div class="bloque-t">
+              <strong id="cd-segundos">--</strong>
+              <small>Seg</small>
+            </div>
+          </div>
+        </div>
 
         <!-- Sección visual de atuendo con SVG animados -->
         <div class="zona-atuendo">
@@ -153,8 +176,8 @@
         </div>
 
         <div class="dato-item">
-          <span class="etiqueta">Atuendo</span>
-          <span class="valor">Pijama temática navideña</span>
+          <span class="etiqueta">Extras del encuentro</span>
+          <span class="valor">Piscina infantil y snacks libres</span>
         </div>
 
         <div class="dato-item dato-ubicacion">
@@ -177,50 +200,74 @@
         </div>
       </section>
 
-      <!-- Actividades -->
+      <!-- Actividades y extras (cuadrícula 2x2) -->
       <section class="actividades" aria-label="Qué habrá en la pijamada">
         <h2>¿Qué nos espera?</h2>
         <div class="grid-tarjetas">
           <article class="tarjeta">
-            <span class="icono" aria-hidden="true">🎈🎲</span>
-            <h3>Juegos</h3>
-            <p>Carrera de globos entre las piernas, bingo navideño y dinámicas para reírnos en grupo.</p>
+            <span class="icono" aria-hidden="true">🎈🎲🎶</span>
+            <h3>Juegos, música y cena</h3>
+            <p>Carrera de globos entre las piernas, bingo navideño, buen ambiente musical y cena para compartir.</p>
+          </article>
+
+          <article class="tarjeta tarjeta-destacada">
+            <span class="icono" aria-hidden="true">🏊‍♂️👶🎄</span>
+            <h3>Piscina para niños</h3>
+            <p>Tendremos piscina disponible para los niños. ¡Recuerden traer traje de baño y muda extra!</p>
+          </article>
+
+          <article class="tarjeta tarjeta-destacada">
+            <span class="icono" aria-hidden="true">🍿🥨🍫</span>
+            <h3>Snacks libres</h3>
+            <p>Si gustan, son libres de llevar los snacks o bocadillos que deseen compartir durante la noche.</p>
           </article>
 
           <article class="tarjeta">
-            <span class="icono" aria-hidden="true">🎶🎄</span>
-            <h3>Música</h3>
-            <p>Ambiente navideño y buena música para acompañar toda la noche.</p>
-          </article>
-
-          <article class="tarjeta">
-            <span class="icono" aria-hidden="true">🍽️✨</span>
-            <h3>Cena</h3>
-            <p>Cena especial para compartir en familia y amigos durante la reunión.</p>
+            <span class="icono" aria-hidden="true">💤✨🎅</span>
+            <h3>Ambiente de pijamada</h3>
+            <p>Una noche relajada, familiar y festiva para cerrar el año con alegría y buenos momentos.</p>
           </article>
         </div>
       </section>
 
-      <!-- Confirmación por WhatsApp -->
+      <!-- Confirmación por WhatsApp con nombre y cantidad de asistentes -->
       <section class="confirmacion" id="confirmar">
         <h2>🎁 Confirma tu asistencia</h2>
         <p class="texto-confirmacion">
-          Toca el botón para enviar tu confirmación por WhatsApp y recibir la dirección del encuentro.
+          Indica tu nombre y cuántas personas asistirán para llevar el conteo y enviarte la dirección por WhatsApp.
         </p>
 
-        <label for="nombre-invitado" class="sr-only">Tu nombre (opcional)</label>
-        <input
-          type="text"
-          id="nombre-invitado"
-          class="campo-nombre"
-          placeholder="Tu nombre (opcional, para firmar el mensaje)"
-          maxlength="60"
-        />
+        <div class="fila-campos">
+          <div class="grupo-campo campo-crece">
+            <label for="nombre-invitado" class="etiqueta-campo">Tu nombre</label>
+            <input
+              type="text"
+              id="nombre-invitado"
+              class="campo-entrada"
+              placeholder="Ej. María López"
+              maxlength="60"
+            />
+          </div>
+
+          <div class="grupo-campo campo-corto">
+            <label for="cantidad-personas" class="etiqueta-campo">Personas que asisten</label>
+            <select id="cantidad-personas" class="campo-entrada">
+              <option value="1" selected>1 persona</option>
+              <option value="2">2 personas</option>
+              <option value="3">3 personas</option>
+              <option value="4">4 personas</option>
+              <option value="5">5 personas</option>
+              <option value="6">6 personas</option>
+              <option value="7">7 personas</option>
+              <option value="8">8 o más personas</option>
+            </select>
+          </div>
+        </div>
 
         <a
           id="btn-whatsapp"
           class="btn-wsp"
-          href="https://wa.me/50576032174?text=%C2%A1Hola%20Familia%20Cano%20Rodr%C3%ADguez!%20Confirmo%20mi%20asistencia%20a%20la%20pijamada%20navide%C3%B1a%20del%20domingo%2027%20de%20diciembre%20a%20las%208%3A00%20p.%20m.%20%C2%BFPodr%C3%ADan%20pasarme%20la%20direcci%C3%B3n%3F"
+          href="https://wa.me/50576032174?text=%C2%A1Hola%20Familia%20Cano%20Rodr%C3%ADguez!%20Confirmo%20mi%20asistencia%20a%20la%20pijamada%20navide%C3%B1a%20del%20domingo%2027%20de%20diciembre%20a%20las%208%3A00%20p.%20m.%20Asistiremos%3A%201%20persona.%20%C2%BFPodr%C3%ADan%20pasarme%20la%20direcci%C3%B3n%3F"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -239,23 +286,53 @@
   </main>
 
   <script>
-    // Enlace dinámico a WhatsApp con nombre opcional
+    // Enlace dinámico a WhatsApp con nombre y cantidad de personas
     const inputNombre = document.getElementById("nombre-invitado");
+    const selectCantidad = document.getElementById("cantidad-personas");
     const btnWsp = document.getElementById("btn-whatsapp");
     const telefono = "50576032174";
 
     function actualizarEnlaceWhatsApp() {
       const nombre = inputNombre.value.trim();
+      const etiquetaCant = selectCantidad.options[selectCantidad.selectedIndex].text;
       const saludoNombre = nombre ? `Soy ${nombre}. ` : "";
       const mensaje =
         `¡Hola Familia Cano Rodríguez! ${saludoNombre}` +
         `Confirmo mi asistencia a la pijamada navideña del domingo 27 de diciembre a las 8:00 p. m. ` +
+        `Asistiremos: ${etiquetaCant}. ` +
         `¿Podrían pasarme la dirección?`;
 
       btnWsp.href = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
     }
 
     inputNombre.addEventListener("input", actualizarEnlaceWhatsApp);
+    selectCantidad.addEventListener("change", actualizarEnlaceWhatsApp);
+
+    // Cuenta regresiva al domingo 27 de diciembre a las 8:00 p. m. (hora local)
+    function actualizarCuentaRegresiva() {
+      const ahora = new Date();
+      let anioObjetivo = ahora.getFullYear();
+      let destino = new Date(anioObjetivo, 11, 27, 20, 0, 0); // Mes 11 = diciembre
+
+      // Si el 27 de diciembre de este año ya pasó, apunta al próximo año
+      if (destino.getTime() < ahora.getTime()) {
+        destino = new Date(anioObjetivo + 1, 11, 27, 20, 0, 0);
+      }
+
+      const diferencia = Math.max(0, destino.getTime() - ahora.getTime());
+      const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+      const horas = Math.floor((diferencia / (1000 * 60 * 60)) % 24);
+      const minutos = Math.floor((diferencia / (1000 * 60)) % 60);
+      const segundos = Math.floor((diferencia / 1000) % 60);
+
+      document.getElementById("cd-dias").textContent = String(dias).padStart(2, "0");
+      document.getElementById("cd-horas").textContent = String(horas).padStart(2, "0");
+      document.getElementById("cd-minutos").textContent = String(minutos).padStart(2, "0");
+      document.getElementById("cd-segundos").textContent = String(segundos).padStart(2, "0");
+    }
+
+    actualizarCuentaRegresiva();
+    setInterval(actualizarCuentaRegresiva, 1000);
 
     // Sonido navideño de campanas sintetizado con Web Audio API (sin .mp3)
     const btnSonido = document.getElementById("btn-sonido");
