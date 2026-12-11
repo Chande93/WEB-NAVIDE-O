@@ -220,7 +220,7 @@
         <a
           id="btn-whatsapp"
           class="btn-wsp"
-          href="https://wa.me/50587708268?text=%C2%A1Hola%20Familia%20Cano%20Rodr%C3%ADguez!%20Confirmo%20mi%20asistencia%20a%20la%20pijamada%20navide%C3%B1a%20del%20domingo%2027%20de%20diciembre%20a%20las%208%3A00%20p.%20m.%20%C2%BFPodr%C3%ADan%20pasarme%20la%20direcci%C3%B3n%3F"
+          href="https://wa.me/50576032174?text=%C2%A1Hola%20Familia%20Cano%20Rodr%C3%ADguez!%20Confirmo%20mi%20asistencia%20a%20la%20pijamada%20navide%C3%B1a%20del%20domingo%2027%20de%20diciembre%20a%20las%208%3A00%20p.%20m.%20%C2%BFPodr%C3%ADan%20pasarme%20la%20direcci%C3%B3n%3F"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -228,7 +228,7 @@
         </a>
 
         <p class="nota-direccion">
-          La dirección se comparte al confirmar al <strong>+505 8770 8268</strong>.
+          La dirección se comparte al confirmar al <strong>+505 7603 2174</strong>.
         </p>
       </section>
 
@@ -242,7 +242,7 @@
     // Enlace dinámico a WhatsApp con nombre opcional
     const inputNombre = document.getElementById("nombre-invitado");
     const btnWsp = document.getElementById("btn-whatsapp");
-    const telefono = "50587708268";
+    const telefono = "50576032174";
 
     function actualizarEnlaceWhatsApp() {
       const nombre = inputNombre.value.trim();
@@ -263,19 +263,18 @@
     let intervaloMelodia = null;
     let sonando = false;
 
-    // Frecuencias en Hz (motivo festivo tipo "Jingle Bells" corto)
     const notas = [
-      { freq: 659.25, dur: 0.24, pausa: 0.28 }, // Mi5
-      { freq: 659.25, dur: 0.24, pausa: 0.28 }, // Mi5
-      { freq: 659.25, dur: 0.42, pausa: 0.52 }, // Mi5
-      { freq: 659.25, dur: 0.24, pausa: 0.28 }, // Mi5
-      { freq: 659.25, dur: 0.24, pausa: 0.28 }, // Mi5
-      { freq: 659.25, dur: 0.42, pausa: 0.52 }, // Mi5
-      { freq: 659.25, dur: 0.24, pausa: 0.28 }, // Mi5
-      { freq: 783.99, dur: 0.24, pausa: 0.28 }, // Sol5
-      { freq: 523.25, dur: 0.24, pausa: 0.28 }, // Do5
-      { freq: 587.33, dur: 0.24, pausa: 0.28 }, // Re5
-      { freq: 659.25, dur: 0.65, pausa: 1.40 }  // Mi5 final + pausa
+      { freq: 659.25, dur: 0.24, pausa: 0.28 },
+      { freq: 659.25, dur: 0.24, pausa: 0.28 },
+      { freq: 659.25, dur: 0.42, pausa: 0.52 },
+      { freq: 659.25, dur: 0.24, pausa: 0.28 },
+      { freq: 659.25, dur: 0.24, pausa: 0.28 },
+      { freq: 659.25, dur: 0.42, pausa: 0.52 },
+      { freq: 659.25, dur: 0.24, pausa: 0.28 },
+      { freq: 783.99, dur: 0.24, pausa: 0.28 },
+      { freq: 523.25, dur: 0.24, pausa: 0.28 },
+      { freq: 587.33, dur: 0.24, pausa: 0.28 },
+      { freq: 659.25, dur: 0.65, pausa: 1.40 }
     ];
 
     function tocarCampana(frecuencia, duracion) {
@@ -289,7 +288,6 @@
       osc.type = "sine";
       osc.frequency.setValueAtTime(frecuencia, ahora);
 
-      // Armónico suave para timbre de campana
       armonico.type = "triangle";
       armonico.frequency.setValueAtTime(frecuencia * 2, ahora);
 
