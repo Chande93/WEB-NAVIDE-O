@@ -1,0 +1,548 @@
+:root {
+  --fondo-noche: #09111e;
+  --pino-oscuro: #123524;
+  --pino-claro: #1c4e36;
+  --vino-oscuro: #5c1422;
+  --rojo-navidad: #991b1b;
+  --dorado: #eab308;
+  --dorado-claro: #fef08a;
+  --crema-fondo: #fffdf8;
+  --tarjeta-bg: #ffffff;
+  --borde-dorado: #e5c46a;
+  --texto-principal: #1e293b;
+  --texto-suave: #475569;
+  --wsp-verde: #15803d;
+  --wsp-hover: #166534;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background:
+    radial-gradient(circle at 15% 12%, rgba(28, 78, 54, 0.55), transparent 42%),
+    radial-gradient(circle at 85% 18%, rgba(153, 27, 27, 0.42), transparent 45%),
+    var(--fondo-noche);
+  color: var(--texto-principal);
+  min-height: 100vh;
+  padding: 32px 16px 52px;
+  line-height: 1.5;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Nieve decorativa suave */
+.nieve-fondo {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.copo {
+  position: absolute;
+  top: -30px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 1rem;
+  animation: caerNieve linear infinite;
+}
+
+.c1 { left: 7%;  animation-duration: 11s; animation-delay: 0s;   font-size: 0.9rem; }
+.c2 { left: 19%; animation-duration: 14s; animation-delay: 2s;   color: rgba(254, 240, 138, 0.7); }
+.c3 { left: 33%; animation-duration: 12s; animation-delay: 4s;   font-size: 1.1rem; }
+.c4 { left: 48%; animation-duration: 15s; animation-delay: 1s; }
+.c5 { left: 62%; animation-duration: 13s; animation-delay: 3s;   color: rgba(254, 240, 138, 0.7); }
+.c6 { left: 75%; animation-duration: 11.5s; animation-delay: 5s; font-size: 0.85rem; }
+.c7 { left: 86%; animation-duration: 14.5s; animation-delay: 1.5s; }
+.c8 { left: 94%; animation-duration: 12.5s; animation-delay: 3.5s; font-size: 1.05rem; }
+
+@keyframes caerNieve {
+  0% {
+    transform: translateY(-20px) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(50vh) translateX(14px) rotate(180deg);
+  }
+  85% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateY(105vh) translateX(-10px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Tarjeta principal con marco de guirnalda y luces */
+.tarjeta-invitacion {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+  padding: 28px;
+  border-radius: 28px;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      #143b28 0px,
+      #143b28 12px,
+      #1d5339 12px,
+      #1d5339 24px
+    );
+  border: 3px solid var(--dorado);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.65),
+    0 0 28px rgba(234, 179, 8, 0.22);
+}
+
+.contenido-interno {
+  background: var(--crema-fondo);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid var(--borde-dorado);
+  box-shadow: inset 0 0 0 3px #fef9ec;
+}
+
+/* Luces alrededor del marco */
+.marco-luces {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.marco-top {
+  top: 7px;
+  left: 46px;
+  right: 46px;
+  flex-direction: row;
+}
+
+.marco-bottom {
+  bottom: 7px;
+  left: 46px;
+  right: 46px;
+  flex-direction: row;
+}
+
+.marco-left {
+  left: 7px;
+  top: 46px;
+  bottom: 46px;
+  flex-direction: column;
+}
+
+.marco-right {
+  right: 7px;
+  top: 46px;
+  bottom: 46px;
+  flex-direction: column;
+}
+
+.luz {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  animation: parpadeoLuz 1.8s infinite alternate ease-in-out;
+}
+
+.luz:nth-child(even) {
+  animation-delay: 0.7s;
+}
+
+.l-rojo  { background: #ff4d6d; color: #ff4d6d; }
+.l-oro   { background: #fde047; color: #fde047; }
+.l-verde { background: #4ade80; color: #4ade80; }
+.l-azul  { background: #38bdf8; color: #38bdf8; }
+
+@keyframes parpadeoLuz {
+  0% {
+    opacity: 0.55;
+    box-shadow: 0 0 4px currentColor;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 12px currentColor, 0 0 18px currentColor;
+    transform: scale(1.12);
+  }
+}
+
+/* Adornos en esquinas */
+.adorno-esquina {
+  position: absolute;
+  z-index: 4;
+  font-size: 1.25rem;
+  background: #102a1d;
+  border: 2px solid var(--dorado);
+  border-radius: 999px;
+  padding: 3px 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+.esq-tl { top: 4px; left: 4px; }
+.esq-tr { top: 4px; right: 4px; }
+.esq-bl { bottom: 4px; left: 4px; }
+.esq-br { bottom: 4px; right: 4px; }
+
+/* Cintillo y portada */
+.cintillo {
+  background: var(--vino-oscuro);
+  color: var(--dorado-claro);
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 10px 16px;
+  border-bottom: 2px solid var(--dorado);
+}
+
+.portada {
+  background: linear-gradient(140deg, var(--pino-oscuro) 0%, var(--pino-claro) 52%, var(--rojo-navidad) 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 22px 30px;
+  border-bottom: 4px solid var(--dorado);
+}
+
+/* Botón de sonido navideño */
+.barra-sonido {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.btn-sonido {
+  background: rgba(9, 17, 30, 0.55);
+  color: var(--dorado-claro);
+  border: 1.5px solid var(--dorado);
+  border-radius: 999px;
+  padding: 7px 16px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, color 0.2s ease;
+}
+
+.btn-sonido:hover {
+  background: rgba(234, 179, 8, 0.22);
+  transform: translateY(-1px);
+}
+
+.btn-sonido.activo {
+  background: var(--dorado);
+  color: #1a1205;
+  box-shadow: 0 0 16px rgba(234, 179, 8, 0.55);
+}
+
+.fila-festiva {
+  font-size: 1.3rem;
+  letter-spacing: 8px;
+  margin-bottom: 10px;
+}
+
+.anfitriones {
+  display: inline-block;
+  background: rgba(9, 17, 30, 0.42);
+  border: 1px solid rgba(254, 240, 138, 0.55);
+  color: var(--dorado-claro);
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.portada h1 {
+  font-size: clamp(2rem, 5vw, 2.85rem);
+  line-height: 1.15;
+  margin-bottom: 10px;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+}
+
+.subtitulo {
+  max-width: 550px;
+  margin: 0 auto 20px;
+  color: #f8fafc;
+  font-size: 1.02rem;
+}
+
+/* Zona de atuendo con ilustraciones animadas */
+.zona-atuendo {
+  background: rgba(9, 17, 30, 0.34);
+  border: 1px solid rgba(254, 240, 138, 0.4);
+  border-radius: 18px;
+  padding: 18px 16px 20px;
+  max-width: 660px;
+  margin: 0 auto;
+}
+
+.etiqueta-atuendo {
+  display: inline-block;
+  background: var(--dorado);
+  color: #1c1404;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.galeria-atuendo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.prenda-card {
+  background: #fffdf8;
+  color: var(--texto-principal);
+  border-radius: 14px;
+  padding: 12px 10px;
+  border: 2px solid #e7cf84;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+}
+
+.svg-prenda {
+  margin-bottom: 6px;
+}
+
+.prenda-titulo {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--pino-oscuro);
+}
+
+.prenda-nota {
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
+
+.anim-flotar-1 { animation: flotarPrenda 3.2s ease-in-out infinite; }
+.anim-flotar-2 { animation: flotarPrenda 3.6s ease-in-out 0.5s infinite; }
+.anim-flotar-3 { animation: flotarPrenda 3.4s ease-in-out 1s infinite; }
+
+@keyframes flotarPrenda {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.2deg);
+  }
+}
+
+/* Datos clave + mapa navideño */
+.datos-clave {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 20px 22px;
+  background: #fef9ec;
+  border-bottom: 1px solid #e8d59e;
+}
+
+.dato-item {
+  background: var(--tarjeta-bg);
+  border: 1px solid #e5d198;
+  border-top: 4px solid var(--pino-claro);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.dato-ubicacion {
+  border-top-color: var(--rojo-navidad);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mapa-navideno {
+  flex-shrink: 0;
+  animation: pulsoMapa 2.6s ease-in-out infinite;
+}
+
+@keyframes pulsoMapa {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+}
+
+.dato-item .etiqueta {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texto-suave);
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.dato-item .valor {
+  font-weight: 700;
+  font-size: 0.94rem;
+  color: var(--texto-principal);
+}
+
+/* Actividades */
+.actividades {
+  padding: 26px 22px 10px;
+}
+
+.actividades h2,
+.confirmacion h2 {
+  text-align: center;
+  font-size: 1.45rem;
+  color: var(--pino-oscuro);
+  margin-bottom: 16px;
+}
+
+.actividades h2::after {
+  content: " ✦ 🎄 ✦ ";
+  display: block;
+  font-size: 0.9rem;
+  color: var(--rojo-navidad);
+  margin-top: 2px;
+}
+
+.grid-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.tarjeta {
+  background: var(--tarjeta-bg);
+  border: 1px solid #e5d198;
+  border-top: 5px solid var(--rojo-navidad);
+  border-radius: 14px;
+  padding: 18px 14px;
+  text-align: center;
+  box-shadow: 0 6px 14px rgba(18, 53, 36, 0.06);
+}
+
+.tarjeta:nth-child(2) { border-top-color: var(--pino-claro); }
+.tarjeta:nth-child(3) { border-top-color: var(--dorado); }
+
+.tarjeta .icono {
+  font-size: 1.65rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.tarjeta h3 {
+  font-size: 1.08rem;
+  margin-bottom: 6px;
+  color: var(--texto-principal);
+}
+
+.tarjeta p {
+  font-size: 0.91rem;
+  color: var(--texto-suave);
+}
+
+/* Confirmación WhatsApp */
+.confirmacion {
+  margin: 22px 22px 26px;
+  background: linear-gradient(180deg, #f0fdf4 0%, #dcfce7 100%);
+  border: 2px solid #86efac;
+  border-radius: 18px;
+  padding: 24px 18px;
+  text-align: center;
+}
+
+.texto-confirmacion {
+  max-width: 500px;
+  margin: 0 auto 14px;
+  color: #166534;
+}
+
+.campo-nombre {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto 14px;
+  padding: 11px 14px;
+  border: 1px solid #86efac;
+  background: #ffffff;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  text-align: center;
+}
+
+.campo-nombre:focus {
+  outline: 2px solid var(--pino-oscuro);
+  border-color: var(--pino-oscuro);
+}
+
+.btn-wsp {
+  display: inline-block;
+  background: var(--wsp-verde);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 14px 26px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(21, 128, 61, 0.28);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-wsp:hover {
+  background: var(--wsp-hover);
+  transform: translateY(-2px);
+}
+
+.nota-direccion {
+  margin-top: 12px;
+  font-size: 0.88rem;
+  color: #374151;
+}
+
+.pie {
+  background: var(--pino-oscuro);
+  color: var(--dorado-claro);
+  text-align: center;
+  padding: 14px 20px;
+  font-size: 0.9rem;
+  border-top: 3px solid var(--dorado);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .tarjeta-invitacion {
+    padding: 20px;
+  }
+
+  .galeria-atuendo,
+  .datos-clave,
+  .grid-tarjetas {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-wsp {
+    display: block;
+    width: 100%;
+  }
+}

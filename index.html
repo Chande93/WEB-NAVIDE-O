@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pijamada Navideña — Familia Cano Rodríguez</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <!-- Nieve decorativa sutil en el fondo -->
+  <div class="nieve-fondo" aria-hidden="true">
+    <span class="copo c1">❄</span>
+    <span class="copo c2">✦</span>
+    <span class="copo c3">❄</span>
+    <span class="copo c4">❅</span>
+    <span class="copo c5">✦</span>
+    <span class="copo c6">❄</span>
+    <span class="copo c7">❅</span>
+    <span class="copo c8">❄</span>
+  </div>
+
+  <main class="tarjeta-invitacion">
+    <!-- Marco perimetral con luces y adornos navideños -->
+    <div class="marco-luces marco-top" aria-hidden="true">
+      <span class="luz l-rojo"></span>
+      <span class="luz l-oro"></span>
+      <span class="luz l-verde"></span>
+      <span class="luz l-azul"></span>
+      <span class="luz l-rojo"></span>
+      <span class="luz l-oro"></span>
+      <span class="luz l-verde"></span>
+      <span class="luz l-azul"></span>
+      <span class="luz l-rojo"></span>
+    </div>
+
+    <div class="marco-luces marco-bottom" aria-hidden="true">
+      <span class="luz l-oro"></span>
+      <span class="luz l-verde"></span>
+      <span class="luz l-azul"></span>
+      <span class="luz l-rojo"></span>
+      <span class="luz l-oro"></span>
+      <span class="luz l-verde"></span>
+      <span class="luz l-azul"></span>
+      <span class="luz l-rojo"></span>
+      <span class="luz l-oro"></span>
+    </div>
+
+    <div class="marco-luces marco-left" aria-hidden="true">
+      <span class="luz l-verde"></span>
+      <span class="luz l-rojo"></span>
+      <span class="luz l-oro"></span>
+      <span class="luz l-azul"></span>
+      <span class="luz l-verde"></span>
+      <span class="luz l-rojo"></span>
+    </div>
+
+    <div class="marco-luces marco-right" aria-hidden="true">
+      <span class="luz l-azul"></span>
+      <span class="luz l-oro"></span>
+      <span class="luz l-rojo"></span>
+      <span class="luz l-verde"></span>
+      <span class="luz l-azul"></span>
+      <span class="luz l-oro"></span>
+    </div>
+
+    <!-- Adornos en las cuatro esquinas -->
+    <span class="adorno-esquina esq-tl" aria-hidden="true">🎄🎀</span>
+    <span class="adorno-esquina esq-tr" aria-hidden="true">🎀🎄</span>
+    <span class="adorno-esquina esq-bl" aria-hidden="true">🔔✨</span>
+    <span class="adorno-esquina esq-br" aria-hidden="true">✨🔔</span>
+
+    <div class="contenido-interno">
+      <div class="cintillo">✦ Domingo 27 de Diciembre · 8:00 p. m. · Noche Especial ✦</div>
+
+      <header class="portada">
+        <div class="barra-sonido">
+          <button
+            type="button"
+            id="btn-sonido"
+            class="btn-sonido"
+            aria-pressed="false"
+          >
+            🔔 Campanas navideñas: Apagadas
+          </button>
+        </div>
+
+        <div class="fila-festiva" aria-hidden="true">🎄 ✨ 🎅 ✨ 🎄</div>
+        <p class="anfitriones">Invita: Familia Cano Rodríguez</p>
+        <h1>Pijamada Navideña</h1>
+        <p class="subtitulo">
+          Ponte tu mejor pijama navideña y acompáñanos a pasar una noche increíble entre juegos, música y cena.
+        </p>
+
+        <!-- Sección visual de atuendo con SVG animados -->
+        <div class="zona-atuendo">
+          <div class="etiqueta-atuendo">
+            Código de vestimenta: <strong>Pijama con temática navideña</strong>
+          </div>
+
+          <div class="galeria-atuendo">
+            <!-- 1. Pijama completa -->
+            <div class="prenda-card anim-flotar-1">
+              <svg class="svg-prenda" viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                <path d="M24 22 L38 16 L45 24 L52 16 L66 22 L73 38 L62 42 L58 31 L58 48 L32 48 L32 31 L28 42 L17 38 Z" fill="#b91c1c" stroke="#450a0a" stroke-width="2" stroke-linejoin="round"/>
+                <line x1="45" y1="24" x2="45" y2="48" stroke="#fef08a" stroke-width="1.8"/>
+                <circle cx="48" cy="31" r="1.6" fill="#fef08a"/>
+                <circle cx="48" cy="38" r="1.6" fill="#fef08a"/>
+                <path d="M32 50 L58 50 L61 81 L47 81 L45 61 L43 81 L29 81 Z" fill="#15803d" stroke="#052e16" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="38" cy="63" r="2" fill="#fde047"/>
+                <circle cx="53" cy="68" r="2" fill="#fde047"/>
+                <circle cx="36" cy="74" r="1.8" fill="#ffffff"/>
+              </svg>
+              <span class="prenda-titulo">Pijama completa</span>
+              <span class="prenda-nota">Estilo navideño</span>
+            </div>
+
+            <!-- 2. Camiseta y pantaloneta -->
+            <div class="prenda-card anim-flotar-2">
+              <svg class="svg-prenda" viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                <path d="M25 20 L36 15 Q45 21 54 15 L65 20 L72 33 L62 38 L58 29 L58 46 L32 46 L32 29 L28 38 L18 33 Z" fill="#0f766e" stroke="#042f2e" stroke-width="2" stroke-linejoin="round"/>
+                <polygon points="45,25 47,30 52,30 48,33 49,38 45,35 41,38 42,33 38,30 43,30" fill="#fde047"/>
+                <path d="M32 49 L58 49 L60 68 L47 68 L45 57 L43 68 L30 68 Z" fill="#991b1b" stroke="#450a0a" stroke-width="2" stroke-linejoin="round"/>
+                <line x1="32" y1="53" x2="58" y2="53" stroke="#fde047" stroke-width="2" stroke-dasharray="4 2"/>
+              </svg>
+              <span class="prenda-titulo">Camiseta y pantaloneta</span>
+              <span class="prenda-nota">Fresca y cómoda</span>
+            </div>
+
+            <!-- 3. Pantuflas navideñas -->
+            <div class="prenda-card anim-flotar-3">
+              <svg class="svg-prenda" viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                <path d="M14 62 Q14 48 28 48 L38 48 Q45 48 45 58 L45 66 L14 66 Z" fill="#dc2626" stroke="#450a0a" stroke-width="2"/>
+                <path d="M14 66 L45 66 L45 70 L14 70 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+                <circle cx="38" cy="52" r="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+                <path d="M46 62 Q46 48 60 48 L70 48 Q77 48 77 58 L77 66 L46 66 Z" fill="#16a34a" stroke="#052e16" stroke-width="2"/>
+                <path d="M46 66 L77 66 L77 70 L46 70 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+                <circle cx="70" cy="52" r="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+                <circle cx="26" cy="36" r="4" fill="#fde047"/>
+                <circle cx="62" cy="34" r="3.5" fill="#fde047"/>
+              </svg>
+              <span class="prenda-titulo">Pantuflas</span>
+              <span class="prenda-nota">Para andar a gusto</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Detalles clave incluyendo mapa navideño en Ubicación -->
+      <section class="datos-clave" aria-label="Detalles del evento">
+        <div class="dato-item">
+          <span class="etiqueta">Fecha y hora</span>
+          <span class="valor">Domingo 27 dic · 8:00 p. m.</span>
+        </div>
+
+        <div class="dato-item">
+          <span class="etiqueta">Atuendo</span>
+          <span class="valor">Pijama temática navideña</span>
+        </div>
+
+        <div class="dato-item dato-ubicacion">
+          <div class="mapa-navideno" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="46" height="46">
+              <polygon points="6,18 22,12 42,18 58,12 58,50 42,56 22,50 6,56" fill="#fef9c3" stroke="#92400e" stroke-width="2.2" stroke-linejoin="round"/>
+              <line x1="22" y1="12" x2="22" y2="50" stroke="#d97706" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <line x1="42" y1="18" x2="42" y2="56" stroke="#d97706" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <path d="M32 10 C24.5 10 19 15.6 19 23.2 C19 32.8 32 45 32 45 C32 45 45 32.8 45 23.2 C45 15.6 39.5 10 32 10 Z" fill="#dc2626" stroke="#450a0a" stroke-width="2"/>
+              <circle cx="32" cy="23" r="5" fill="#fef08a"/>
+              <path d="M22 14 Q32 3 43 13 Z" fill="#b91c1c" stroke="#450a0a" stroke-width="1.6"/>
+              <rect x="21" y="13" width="23" height="4" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+              <circle cx="44" cy="12" r="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+            </svg>
+          </div>
+          <div class="texto-ubicacion">
+            <span class="etiqueta">Ubicación</span>
+            <span class="valor">Se envía al confirmar por WhatsApp</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Actividades -->
+      <section class="actividades" aria-label="Qué habrá en la pijamada">
+        <h2>¿Qué nos espera?</h2>
+        <div class="grid-tarjetas">
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">🎈🎲</span>
+            <h3>Juegos</h3>
+            <p>Carrera de globos entre las piernas, bingo navideño y dinámicas para reírnos en grupo.</p>
+          </article>
+
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">🎶🎄</span>
+            <h3>Música</h3>
+            <p>Ambiente navideño y buena música para acompañar toda la noche.</p>
+          </article>
+
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">🍽️✨</span>
+            <h3>Cena</h3>
+            <p>Cena especial para compartir en familia y amigos durante la reunión.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Confirmación por WhatsApp -->
+      <section class="confirmacion" id="confirmar">
+        <h2>🎁 Confirma tu asistencia</h2>
+        <p class="texto-confirmacion">
+          Toca el botón para enviar tu confirmación por WhatsApp y recibir la dirección del encuentro.
+        </p>
+
+        <label for="nombre-invitado" class="sr-only">Tu nombre (opcional)</label>
+        <input
+          type="text"
+          id="nombre-invitado"
+          class="campo-nombre"
+          placeholder="Tu nombre (opcional, para firmar el mensaje)"
+          maxlength="60"
+        />
+
+        <a
+          id="btn-whatsapp"
+          class="btn-wsp"
+          href="https://wa.me/50587708268?text=%C2%A1Hola%20Familia%20Cano%20Rodr%C3%ADguez!%20Confirmo%20mi%20asistencia%20a%20la%20pijamada%20navide%C3%B1a%20del%20domingo%2027%20de%20diciembre%20a%20las%208%3A00%20p.%20m.%20%C2%BFPodr%C3%ADan%20pasarme%20la%20direcci%C3%B3n%3F"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Confirmar asistencia por WhatsApp
+        </a>
+
+        <p class="nota-direccion">
+          La dirección se comparte al confirmar al <strong>+505 8770 8268</strong>.
+        </p>
+      </section>
+
+      <footer class="pie">
+        <p>🎄 Con cariño, <strong>Familia Cano Rodríguez</strong> · ¡Te esperamos con tu atuendo navideño! ❄️</p>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    // Enlace dinámico a WhatsApp con nombre opcional
+    const inputNombre = document.getElementById("nombre-invitado");
+    const btnWsp = document.getElementById("btn-whatsapp");
+    const telefono = "50587708268";
+
+    function actualizarEnlaceWhatsApp() {
+      const nombre = inputNombre.value.trim();
+      const saludoNombre = nombre ? `Soy ${nombre}. ` : "";
+      const mensaje =
+        `¡Hola Familia Cano Rodríguez! ${saludoNombre}` +
+        `Confirmo mi asistencia a la pijamada navideña del domingo 27 de diciembre a las 8:00 p. m. ` +
+        `¿Podrían pasarme la dirección?`;
+
+      btnWsp.href = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+    }
+
+    inputNombre.addEventListener("input", actualizarEnlaceWhatsApp);
+
+    // Sonido navideño de campanas sintetizado con Web Audio API (sin .mp3)
+    const btnSonido = document.getElementById("btn-sonido");
+    let audioCtx = null;
+    let intervaloMelodia = null;
+    let sonando = false;
+
+    // Frecuencias en Hz (motivo festivo tipo "Jingle Bells" corto)
+    const notas = [
+      { freq: 659.25, dur: 0.24, pausa: 0.28 }, // Mi5
+      { freq: 659.25, dur: 0.24, pausa: 0.28 }, // Mi5
+      { freq: 659.25, dur: 0.42, pausa: 0.52 }, // Mi5
+      { freq: 659.25, dur: 0.24, pausa: 0.28 }, // Mi5
+      { freq: 659.25, dur: 0.24, pausa: 0.28 }, // Mi5
+      { freq: 659.25, dur: 0.42, pausa: 0.52 }, // Mi5
+      { freq: 659.25, dur: 0.24, pausa: 0.28 }, // Mi5
+      { freq: 783.99, dur: 0.24, pausa: 0.28 }, // Sol5
+      { freq: 523.25, dur: 0.24, pausa: 0.28 }, // Do5
+      { freq: 587.33, dur: 0.24, pausa: 0.28 }, // Re5
+      { freq: 659.25, dur: 0.65, pausa: 1.40 }  // Mi5 final + pausa
+    ];
+
+    function tocarCampana(frecuencia, duracion) {
+      if (!audioCtx) return;
+
+      const ahora = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const armonico = audioCtx.createOscillator();
+      const ganancia = audioCtx.createGain();
+
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(frecuencia, ahora);
+
+      // Armónico suave para timbre de campana
+      armonico.type = "triangle";
+      armonico.frequency.setValueAtTime(frecuencia * 2, ahora);
+
+      const gananciaArmonico = audioCtx.createGain();
+      gananciaArmonico.gain.setValueAtTime(0.18, ahora);
+
+      ganancia.gain.setValueAtTime(0.001, ahora);
+      ganancia.gain.exponentialRampToValueAtTime(0.12, ahora + 0.02);
+      ganancia.gain.exponentialRampToValueAtTime(0.0008, ahora + duracion);
+
+      osc.connect(ganancia);
+      armonico.connect(gananciaArmonico);
+      gananciaArmonico.connect(ganancia);
+      ganancia.connect(audioCtx.destination);
+
+      osc.start(ahora);
+      armonico.start(ahora);
+      osc.stop(ahora + duracion + 0.03);
+      armonico.stop(ahora + duracion + 0.03);
+    }
+
+    function reproducirSecuencia() {
+      let tiempoAcumulado = 0;
+      notas.forEach((nota) => {
+        setTimeout(() => {
+          if (sonando) tocarCampana(nota.freq, nota.dur);
+        }, tiempoAcumulado * 1000);
+        tiempoAcumulado += nota.pausa;
+      });
+      return tiempoAcumulado * 1000;
+    }
+
+    function iniciarSonido() {
+      const AudioContexto = window.AudioContext || window.webkitAudioContext;
+      if (!audioCtx) {
+        audioCtx = new AudioContexto();
+      }
+      if (audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+
+      sonando = true;
+      btnSonido.setAttribute("aria-pressed", "true");
+      btnSonido.classList.add("activo");
+      btnSonido.textContent = "🔔 Campanas navideñas: Encendidas";
+
+      const duracionCiclo = reproducirSecuencia();
+      intervaloMelodia = setInterval(() => {
+        if (sonando) reproducirSecuencia();
+      }, duracionCiclo);
+    }
+
+    function detenerSonido() {
+      sonando = false;
+      btnSonido.setAttribute("aria-pressed", "false");
+      btnSonido.classList.remove("activo");
+      btnSonido.textContent = "🔕 Campanas navideñas: Apagadas";
+
+      if (intervaloMelodia) {
+        clearInterval(intervaloMelodia);
+        intervaloMelodia = null;
+      }
+    }
+
+    btnSonido.addEventListener("click", () => {
+      if (!sonando) {
+        iniciarSonido();
+      } else {
+        detenerSonido();
+      }
+    });
+  </script>
+</body>
+</html>
